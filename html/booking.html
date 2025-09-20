@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز طلب - مخبز الكيك اللذيذ</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="bg-primary text-white py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="mb-0"><i class="fas fa-calendar-check me-2"></i>حجز طلب</h1>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="login.html" class="btn btn-light me-2">تسجيل الدخول</a>
+                    <a href="contact.html" class="btn btn-outline-light">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cakes.html">أنواع الكيك</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="booking.html">حجز طلب</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <h2 class="text-center">احجز كيكك المفضل</h2>
+            <p class="text-center text-muted">املأ البيانات التالية لحجز طلبك</p>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow">
+                        <div class="card-body p-5">
+                            <form id="bookingForm" novalidate>
+                                <!-- Cake Selection -->
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">نوع الكيك *</label>
+                                        <select class="form-select" id="cakeType" required>
+                                            <option value="">اختر نوع الكيك</option>
+                                            <option value="شوكولاتة">كيك الشوكولاتة - 25 ريال</option>
+                                            <option value="فراولة">كيك الفراولة - 30 ريال</option>
+                                            <option value="فانيليا">كيك الفانيليا - 22 ريال</option>
+                                            <option value="جبن">كيك الجبن - 35 ريال</option>
+                                            <option value="مكسرات">كيك المكسرات - 28 ريال</option>
+                                            <option value="ليمون">كيك الليمون - 26 ريال</option>
+                                        </select>
+                                        <div class="invalid-feedback">يرجى اختيار نوع الكيك</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">الحجم *</label>
+                                        <select class="form-select" id="cakeSize" required>
+                                            <option value="">اختر الحجم</option>
+                                            <option value="صغير">صغير (1-2 أشخاص)</option>
+                                            <option value="متوسط">متوسط (3-4 أشخاص)</option>
+                                            <option value="كبير">كبير (5-6 أشخاص)</option>
+                                            <option value="عائلي">عائلي (7+ أشخاص)</option>
+                                        </select>
+                                        <div class="invalid-feedback">يرجى اختيار حجم الكيك</div>
+                                    </div>
+                                </div>
+
+                                <!-- Customer Information -->
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">الاسم الكامل *</label>
+                                        <input type="text" class="form-control" id="customerName" required>
+                                        <div class="invalid-feedback">يرجى إدخال الاسم الكامل</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">رقم الهاتف *</label>
+                                        <input type="tel" class="form-control" id="phone" required>
+                                        <div class="invalid-feedback">يرجى إدخال رقم الهاتف</div>
+                                    </div>
+                                </div>
+
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">البريد الإلكتروني</label>
+                                        <input type="email" class="form-control" id="email">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">العنوان *</label>
+                                        <input type="text" class="form-control" id="address" required>
+                                        <div class="invalid-feedback">يرجى إدخال العنوان</div>
+                                    </div>
+                                </div>
+
+                                <!-- Date and Time -->
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">تاريخ التوصيل *</label>
+                                        <input type="date" class="form-control" id="deliveryDate" required>
+                                        <div class="invalid-feedback">يرجى اختيار تاريخ التوصيل</div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">وقت التوصيل *</label>
+                                        <select class="form-select" id="deliveryTime" required>
+                                            <option value="">اختر الوقت</option>
+                                            <option value="09:00-12:00">9:00 ص - 12:00 م</option>
+                                            <option value="12:00-15:00">12:00 م - 3:00 م</option>
+                                            <option value="15:00-18:00">3:00 م - 6:00 م</option>
+                                            <option value="18:00-21:00">6:00 م - 9:00 م</option>
+                                        </select>
+                                        <div class="invalid-feedback">يرجى اختيار وقت التوصيل</div>
+                                    </div>
+                                </div>
+
+                                <!-- Special Instructions -->
+                                <div class="mb-4">
+                                    <label class="form-label">تعليمات خاصة</label>
+                                    <textarea class="form-control" id="specialInstructions" rows="3" placeholder="أي تعليمات خاصة للكيك..."></textarea>
+                                </div>
+
+                                <!-- Payment Method -->
+                                <div class="mb-4">
+                                    <label class="form-label">طريقة الدفع *</label>
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="paymentMethod" id="cash" value="cash" required>
+                                                <label class="form-check-label" for="cash">
+                                                    <i class="fas fa-money-bill-wave me-2"></i>دفع عند الاستلام
+                                                </label>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" name="paymentMethod" id="card" value="card" required>
+                                                <label class="form-check-label" for="card">
+                                                    <i class="fas fa-credit-card me-2"></i>دفع بالبطاقة
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-check me-2"></i>تأكيد الحجز
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>مخبز الكيك اللذيذ</h5>
+                    <p>نقدم ألذ أنواع الكيك والحلويات</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

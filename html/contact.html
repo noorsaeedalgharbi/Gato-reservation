@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - مخبز الكيك اللذيذ</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="bg-primary text-white py-3">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h1 class="mb-0"><i class="fas fa-envelope me-2"></i>تواصل معنا</h1>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="login.html" class="btn btn-light me-2">تسجيل الدخول</a>
+                    <a href="contact.html" class="btn btn-outline-light">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cakes.html">أنواع الكيك</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="booking.html">حجز طلب</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <h2 class="text-center">تواصل معنا</h2>
+            <p class="text-center text-muted">نحن هنا لخدمتك في أي وقت</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Info Cards -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-phone fa-3x text-primary mb-3"></i>
+                            <h5 class="card-title">اتصل بنا</h5>
+                            <p class="card-text">+967783440079</p>
+                            <p class="card-text">+967783440079</p>
+                        </div>
+                    </div>s
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-envelope fa-3x text-success mb-3"></i>
+                            <h5 class="card-title">البريد الإلكتروني</h5>
+                            <p class="card-text">noor@deliciouscake.com</p>
+                            <p class="card-text">noor@deliciouscake.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-map-marker-alt fa-3x text-danger mb-3"></i>
+                            <h5 class="card-title">العنوان</h5>
+                            <p class="card-text">شارع شرتون صنعاء</p>
+                          
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form and Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Form -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="mb-0"><i class="fas fa-paper-plane me-2"></i>أرسل لنا رسالة</h5>
+                        </div>
+                        <div class="card-body">
+                            <form id="contactForm" novalidate>
+                                <div class="mb-3">
+                                    <label class="form-label">الاسم *</label>
+                                    <input type="text" class="form-control" id="contactName" required>
+                                    <div class="invalid-feedback">يرجى إدخال الاسم</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">البريد الإلكتروني *</label>
+                                    <input type="email" class="form-control" id="contactEmail" required>
+                                    <div class="invalid-feedback">يرجى إدخال بريد إلكتروني صحيح</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">رقم الهاتف</label>
+                                    <input type="tel" class="form-control" id="contactPhone">
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">الموضوع *</label>
+                                    <select class="form-select" id="contactSubject" required>
+                                        <option value="">اختر الموضوع</option>
+                                        <option value="استفسار">استفسار عام</option>
+                                        <option value="شكوى">شكوى</option>
+                                        <option value="اقتراح">اقتراح</option>
+                                        <option value="طلب خاص">طلب خاص</option>
+                                        <option value="أخرى">أخرى</option>
+                                    </select>
+                                    <div class="invalid-feedback">يرجى اختيار الموضوع</div>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label class="form-label">الرسالة *</label>
+                                    <textarea class="form-control" id="contactMessage" rows="4" required></textarea>
+                                    <div class="invalid-feedback">يرجى كتابة الرسالة</div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane me-2"></i>إرسال الرسالة
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map and Social Media -->
+                <div class="col-lg-6 mb-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="mb-0"><i class="fas fa-map me-2"></i>موقعنا</h5>
+                        </div>
+                        <div class="card-body">
+                            <!-- Simple Map Placeholder -->
+                            <div class="map-placeholder bg-light d-flex align-items-center justify-content-center" style="height: 200px;">
+                                <div class="text-center">
+                                    <i class="fas fa-map-marker-alt fa-3x text-muted mb-2"></i>
+                                    <p class="text-muted">خريطة الموقع</p>
+                                    <small class="text-muted">شارع شرتون صنعاء</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="card mt-4">
+                        <div class="card-header">
+                            <h5 class="mb-0"><i class="fas fa-share-alt me-2"></i>تابعنا على</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row text-center">
+                                <div class="col-4">
+                                    <a href="#" class="text-primary">
+                                        <i class="fab fa-facebook fa-2x"></i>
+                                        <p class="mt-2">فيسبوك</p>
+                                    </a>
+                                </div>
+                                <div class="col-4">
+                                    <a href="#" class="text-danger">
+                                        <i class="fab fa-instagram fa-2x"></i>
+                                        <p class="mt-2">إنستغرام</p>
+                                    </a>
+                                </div>
+                                <div class="col-4">
+                                    <a href="#" class="text-info">
+                                        <i class="fab fa-twitter fa-2x"></i>
+                                        <p class="mt-2">تويتر</p>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Hours Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-header text-center">
+                            <h5 class="mb-0"><i class="fas fa-clock me-2"></i>ساعات العمل</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row text-center">
+                                <div class="col-md-6">
+                                    <h6>الأحد - الخميس</h6>
+                                    <p class="text-muted">8:00 ص - 10:00 م</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6>الجمعة - السبت</h6>
+                                    <p class="text-muted">2:00 م - 11:00 م</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>مخبز الكيك اللذيذ</h5>
+                    <p>نقدم ألذ أنواع الكيك والحلويات</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <!-- Custom JS -->
+    <script src="../js/main.js"></script>
+</body>
+</html>
